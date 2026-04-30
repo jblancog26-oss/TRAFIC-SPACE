@@ -7,77 +7,153 @@
     <link rel="stylesheet" href="css/stile.css">
 </head>
 <body>
-    <header class="site-header">
-        <div class="header-contenedor">
-            <a class="logo" href="#">
+    <div class="document">
+        <header class="header">
+        <div class="header__container">
+            <a class="header__logo" href="#">
                 <img src="imajenes/logo.jpg" alt="Logo">
                 <span>Trafic Space</span>
             </a>
-            <nav class="nav-principal">
-                <a href="#">Inicio</a>
-                <a href="#">Acerca de</a>
-                <a href="#">Contacto</a>
+            <nav class="nav">
+                <a href="#" class="nav__link" data-vista="inicio">Inicio</a>
+                <a href="#" class="nav__link" data-vista="vehiculos">Datos Vehiculares</a>
+                <a href="#" class="nav__link" data-vista="docs">Documentación</a>
             </nav>
         </div>
     </header>
 
-    <main class="contenido">
-        <section class="hero">
+    <main class="main-content">
+        <section class="hero-section">
             <img src="imajenes/1.jpg" alt="Imagen de portada">
         </section>
-        <section class="intro">
-            <h2>Tu espacio de movilidad inteligente</h2>
-            <div class="intro-grid">
-                <div class="intro-card">
+
+        <div class="views-container">
+            <section class="view active" id="inicio">
+                <div class="section-intro">
+                    <h2>Tu espacio de movilidad inteligente</h2>
+            <div class="intro__grid">
+                <div class="intro__card">
                     <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempora impedit sunt quasi fuga, qui numquam perspiciatis repudiandae sapiente officiis dicta omnis temporibus, doloribus, ea debitis expedita eaque a nesciunt voluptatem?</p>
                 </div>
-                <div class="intro-card">
+                <div class="intro__card">
                     <img src="imajenes/logo.jpg" alt="Imagen de intro">
                 </div>
             </div>
             <h2>quienes somos</h2>
             <div id="presentación">
-                <p>Somos un equipo apasionado por la movilidad inteligente y el tráfico eficiente. Nuestro objetivo es proporcionar soluciones innovadoras para mejorar la experiencia de los usuarios en la carretera. Aquí presentamos a los miembros clave de nuestro equipo:</p>
-                <table class="equipo-tabla">
-                    <thead>
-                        <tr>
-                            <th>Imagen</th>
-                            <th>Nombre</th>
-                            <th>Cargo</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td><img src="https://via.placeholder.com/80x80" alt="Miembro 1"></td>
-                            <td></td>
-                            <td></td>
-                        </tr>
-                        <tr>
-                            <td><img src="https://via.placeholder.com/80x80" alt="Miembro 2"></td>
-                            <td></td>
-                            <td></td>
-                        </tr>
-                        <tr>
-                            <td><img src="https://via.placeholder.com/80x80" alt="Miembro 3"></td>
-                            <td></td>
-                            <td></td>
-                        </tr>
-                                                <tr>
-                            <td><img src="https://via.placeholder.com/80x80" alt="Miembro 4"></td>
-                            <td></td>
-                            <td></td>
-                        </tr>
-                    </tbody>
-                </table>
+                <div class="team-grid">
+                    <article class="team-member">
+                        <img class="team-member__image" src="imajenes/1.jpg" alt="Trabajador 1">
+                        <div class="team-member__info">
+                            <h3>Juan Pérez</h3>
+                            <p class="team-member__role">Cargo: Coordinador de Tráfico</p>
+                            <p>Especialista en organización de rutas y supervisión de señales urbanas.</p>
+                        </div>
+                    </article>
+                    <article class="team-member">
+                        <img class="team-member__image" src="imajenes/1.jpg" alt="Trabajador 2">
+                        <div class="team-member__info">
+                            <h3>María López</h3>
+                            <p class="team-member__role">Cargo: Analista de Movilidad</p>
+                            <p>Encargada del análisis de datos de flujo vehicular y propuestas de mejora.</p>
+                        </div>
+                    </article>
+                    <article class="team-member">
+                        <img class="team-member__image" src="imajenes/1.jpg" alt="Trabajador 3">
+                        <div class="team-member__info">
+                            <h3>Carlos García</h3>
+                            <p class="team-member__role">Cargo: Técnico en Señalización</p>
+                            <p>Responsable del mantenimiento y actualización de la señalización vial.</p>
+                        </div>
+                    </article>
+                    <article class="team-member">
+                        <img class="team-member__image" src="imajenes/1.jpg" alt="Trabajador 4">
+                        <div class="team-member__info">
+                            <h3>Ana Torres</h3>
+                            <p class="team-member__role">Cargo: Gestora de Proyectos</p>
+                            <p>Lidera proyectos de movilidad inteligente y supervisa el equipo de trabajo.</p>
+                        </div>
+                    </article>
+                </div>
             </div>
+        </section>
+
+        <section class="view" id="vehiculos">
+            <div class="section-intro">
+                <h2>Datos Vehiculares</h2>
+                <p>Monitoreo y análisis en tiempo real del flujo vehicular en la ciudad.</p>
+                <div class="stats__grid">
+                    <div class="stat-card">
+                        <div class="stat-card__number">1,234</div>
+                        <p>Vehículos detectados</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__number">98%</div>
+                        <p>Cobertura de sensores</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__number">12.5°C</div>
+                        <p>Velocidad promedio</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__number">24/7</div>
+                        <p>Monitoreo activo</p>
+                    </div>
+                </div>
+                <div class="data-visualizations">
+                    <div class="chart-container">
+                        <h3>Gráfica de Flujo Vehicular</h3>
+                        <div class="chart-placeholder"></div>
+                    </div>
+                    <div class="map-container">
+                        <h3>Mapa de Cobertura</h3>
+                        <div class="map-placeholder"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="view" id="docs">
+            <div class="section-intro">
+                <h2>Documentación</h2>
+                <p>Recursos y guías para utilizar nuestros servicios de movilidad inteligente.</p>
+                <div class="docs__grid">
+                    <div class="doc-card">
+                        <h3>documento de desarrolladores</h3>
+                        <p>DOCUMENTACIÓN COMUN DE LOS DESARROLLADORES</p>
+                        <a href="https://docs.google.com/document/d/1VtIK_hBV_1s1MxdWB1gK_w868KPHjnOU93ZpmeEd0DM/edit?pli=1&tab=t.0" class="doc-card__link">Ver más →</a>
+                    </div>
+                    <div class="doc-card">
+                        <h3>Diario de Desarrollo</h3>
+                        <p>Registro de avances y decisiones tomadas durante el desarrollo del proyecto.</p>
+                        <a href="https://docs.google.com/document/d/1VtIK_hBV_1s1MxdWB1gK_w868KPHjnOU93ZpmeEd0DM/edit?pli=1&tab=t.0" class="doc-card__link">Ver más →</a>
+                    </div>
+                    <div class="doc-card">
+                        <h3>GIT WEBB</h3>
+                        <p>githut official de trafick space</p>
+                        <a href="https://github.com/jblancog26-oss/TRAFIC-SPACE" class="doc-card__link">Ver más →</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </div >
+                </div>
+            </section>
         </section>
     </main>
 
     <footer>
         <p>&copy; 2026 Mi Página Web. Todos los derechos reservados.</p>
         <p> ies castelar  </p>
+        <p>redes sociales</p>
+        <div class="social-links">
+            <a href="https://www.facebook.com/iescastelar" target="_blank">Facebook</a>
+            <a href="https://twitter.com/iescastelar" target="_blank">Twitter</a>
+            <a href="https://www.instagram.com/iescastelar/" target="_blank">Instagram</a>
     </footer>
 
+    </div>
     <script src="js/scrip.js"></script>
 </body>
 </html>
